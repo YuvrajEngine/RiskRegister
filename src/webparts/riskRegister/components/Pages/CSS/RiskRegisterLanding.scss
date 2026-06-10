@@ -1,13 +1,7 @@
 /* =========================================================
    SHAREPOINT MODERN PAGE FULL WIDTH FIX
-   WORKS AFTER DEPLOYMENT
 ========================================================= */
- 
- 
-/* =========================================================
-   1. HIDE DEFAULT SHAREPOINT UI ELEMENTS
-========================================================= */
- 
+
 #spCommandBar,
 #spSiteHeader,
 #spLeftNav,
@@ -22,12 +16,7 @@
 .ms-HubNav {
   display: none !important;
 }
- 
- 
-/* =========================================================
-   2. RESET GLOBAL PAGE SPACING
-========================================================= */
- 
+
 html,
 body {
   margin: 0 !important;
@@ -37,12 +26,7 @@ body {
   overflow-x: hidden !important;
   font-family: Arial, Helvetica, sans-serif !important;
 }
- 
- 
-/* =========================================================
-   3. FULL WIDTH SHAREPOINT CONTAINERS
-========================================================= */
- 
+
 #workbenchPageContent,
 #spPageCanvasContent,
 .CanvasComponent,
@@ -63,12 +47,7 @@ body {
   padding: 0 !important;
   box-sizing: border-box !important;
 }
- 
- 
-/* =========================================================
-   4. REMOVE INTERNAL GAPS BETWEEN CONTAINERS
-========================================================= */
- 
+
 #workbenchPageContent > div,
 #workbenchPageContent > div > div,
 #workbenchPageContent > div > div > div,
@@ -80,12 +59,7 @@ body {
   width: 100% !important;
   max-width: 100% !important;
 }
- 
- 
-/* =========================================================
-   5. SHAREPOINT PAGE WRAPPERS FULL WIDTH FIX
-========================================================= */
- 
+
 .spAppAndPropertyPanelContainer,
 .mainContent,
 .RootFlexContainer,
@@ -98,12 +72,7 @@ body {
   margin: 0 !important;
   padding: 0 !important;
 }
- 
- 
-/* =========================================================
-   6. BOOTSTRAP CONTAINER OVERRIDE
-========================================================= */
- 
+
 .container,
 .container-fluid {
   width: 100% !important;
@@ -111,57 +80,37 @@ body {
   margin: 0 !important;
   padding: 0 !important;
 }
- 
- 
-/* =========================================================
-   7. FLUENT / FABRIC UI FIX
-========================================================= */
- 
+
 .ms-Fabric,
 .ms-Stack,
 .ms-StackItem {
   width: 100% !important;
   max-width: 100% !important;
 }
- 
- 
-/* =========================================================
-   8. GLOBAL BOX MODEL FIX
-========================================================= */
- 
+
 div,
 section {
   box-sizing: border-box !important;
 }
- 
- 
-/* =========================================================
-   9. FIX RIGHT SIDE WHITE SPACE ISSUE
-========================================================= */
- 
+
 .CanvasComponent,
 .CanvasZone {
   overflow: hidden !important;
 }
- 
- 
-/* =========================================================
-   10. FINAL GLOBAL SAFETY OVERRIDES
-========================================================= */
- 
+
 body,
 #spPageCanvasContent {
   display: block !important;
 }
- 
+
 html,
 body {
   overflow-x: hidden !important;
 }
- 
- 
+
 /* ===================== END SHAREPOINT FIX ===================== */
 
+/* WRAPPER */
 .rr-wrapper {
   display: flex;
   height: 100vh;
@@ -176,7 +125,7 @@ body {
   background: #f5f6fa;
 }
 
-// HEADER
+/* HEADER */
 .rr-header {
   display: flex;
   align-items: center;
@@ -189,43 +138,43 @@ body {
   z-index: 100;
   min-height: 64px;
   box-sizing: border-box;
-
-  .header-left {
-    display: flex;
-    align-items: center;
-  }
-
-  .company-logo img {
-    height: 36px;
-    width: auto;
-    border-radius: 50%;
-    object-fit: contain;
-    display: block;
-  }
-
-  .header-right {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-
-    .user-name {
-      font-size: 18px;
-      font-weight: 600;
-      color: #ffffff;
-    }
-
-    .user-icon img {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid #dcdcdc;
-      display: block;
-    }
-  }
 }
 
-// BODY
+.rr-header .header-left {
+  display: flex;
+  align-items: center;
+}
+
+.rr-header .company-logo img {
+  height: 36px;
+  width: auto;
+  border-radius: 50%;
+  object-fit: contain;
+  display: block;
+}
+
+.rr-header .header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rr-header .header-right .user-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.rr-header .header-right .user-icon img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #dcdcdc;
+  display: block;
+}
+
+/* BODY */
 .rr-body {
   padding: 24px;
   display: flex;
@@ -233,18 +182,16 @@ body {
   gap: 20px;
 }
 
-// PAGE TITLE
-.page-header {
-  .page-title {
-    margin: 0;
-    font-size: 22px;
-    font-weight: 700;
-    text-align: center;
-    color: #000000;
-  }
+/* PAGE TITLE */
+.page-header .page-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: #000000;
 }
 
-// FORM CARD
+/* FORM CARD */
 .form-container {
   background: #ffffff;
   border-radius: 8px;
@@ -252,7 +199,7 @@ body {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
-// SECTION HEADING
+/* SECTION HEADING */
 .section-heading {
   font-size: 15px;
   font-weight: 600;
@@ -264,7 +211,7 @@ body {
   margin-bottom: 16px;
 }
 
-// VENDOR META GRID
+/* VENDOR META GRID */
 .vendor-meta-grid {
   display: flex;
   flex-direction: column;
@@ -275,51 +222,72 @@ body {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
+}
 
-  @media (max-width: 640px) {
+@media (max-width: 640px) {
+  .vendor-meta-row {
     grid-template-columns: 1fr;
   }
 }
 
-// FIELD
+/* FIELD */
 .rr-field {
   display: flex;
   flex-direction: column;
   gap: 5px;
-
-  label {
-    font-size: 12px;
-    font-weight: 600;
-    color: #000000;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-  }
-
-  input {
-    height: 36px;
-    padding: 0 10px;
-    border: 1px solid #d0d5dd;
-    border-radius: 5px;
-    font-size: 13px;
-    color: #333;
-    background: #ffffff;
-    outline: none;
-    transition: border-color 0.2s;
-
-    &:focus {
-      border-color: #000000;
-      box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
-    }
-
-    &:disabled {
-      background: #f0f2f5;
-      color: #666;
-      cursor: not-allowed;
-    }
-  }
 }
 
-// QUESTIONNAIRE TABLE
+.rr-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.rr-field input,
+.rr-field .rr-select {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #d0d5dd;
+  border-radius: 5px;
+  font-size: 13px;
+  color: #333;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.rr-field input:focus,
+.rr-field .rr-select:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.rr-field input:disabled {
+  background: #f0f2f5;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.rr-field .rr-select {
+  cursor: pointer;
+  appearance: auto;
+}
+
+.rr-field .rr-select:disabled {
+  background: #f0f2f5;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* REQUIRED STAR */
+.required {
+  color: #e53935;
+  margin-left: 2px;
+}
+
+/* QUESTIONNAIRE TABLE */
 .questionnaire-table {
   width: 100%;
   border: 1px solid #e0e0e0;
@@ -329,47 +297,48 @@ body {
 
 .q-table-header {
   display: grid;
-  grid-template-columns: 60px 1fr 120px 160px 200px;
+  grid-template-columns: 60px 1fr 110px 180px 200px;
   background: #000000;
   color: #ffffff;
   font-size: 13px;
   font-weight: 600;
   padding: 10px 12px;
   gap: 8px;
-
-  @media (max-width: 1024px) {
-    grid-template-columns: 40px 1fr 100px 120px 160px;
-  }
 }
 
-.q-table-body {
-  .q-table-row {
-    display: grid;
-    grid-template-columns: 60px 1fr 120px 160px 200px;
-    align-items: center;
-    padding: 10px 12px;
-    gap: 8px;
-    border-bottom: 1px solid #f0f0f0;
-    font-size: 13px;
-    color: #333;
+.q-table-body .q-table-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 110px 180px 200px;
+  align-items: center;
+  padding: 10px 12px;
+  gap: 8px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+  color: #333;
+}
 
-    &:last-child {
-      border-bottom: none;
-    }
+.q-table-body .q-table-row:last-child {
+  border-bottom: none;
+}
 
-    &:nth-child(even) {
-      background: #fafafa;
-    }
+.q-table-body .q-table-row:nth-child(even) {
+  background: #fafafa;
+}
 
-    @media (max-width: 1024px) {
-      grid-template-columns: 40px 1fr 100px 120px 160px;
-    }
+@media (max-width: 1100px) {
+  .q-table-header,
+  .q-table-body .q-table-row {
+    grid-template-columns: 50px 1fr 90px 150px 160px;
   }
 }
 
 .q-col-sn {
   text-align: center;
   font-weight: 600;
+  color: #555;
+}
+
+.q-table-header .q-col-sn {
   color: #ffffff;
 }
 
@@ -377,52 +346,73 @@ body {
   color: #1f2937;
 }
 
-.q-col-type,
-.q-col-evidence {
+.q-col-type {
   color: #4b5563;
   font-size: 13px;
 }
 
-.q-col-response {
-  .q-input {
-    width: 100%;
-    height: 32px;
-    padding: 0 8px;
-    border: 1px solid #d0d5dd;
-    border-radius: 4px;
-    font-size: 13px;
-    color: #333;
-    background: #ffffff;
-    outline: none;
-    box-sizing: border-box;
-    transition: border-color 0.2s;
-
-    &:focus {
-      border-color: #000000;
-      box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
-    }
-
-    &[type="number"] {
-      -moz-appearance: textfield;
-
-      &::-webkit-inner-spin-button,
-      &::-webkit-outer-spin-button {
-        display: none;
-      }
-    }
-  }
+/* ATTACHMENT */
+.attachment-wrapper {
+  display: flex;
+  align-items: center;
 }
 
-// SECTION PLACEHOLDER
-.section-placeholder {
+.attachment-label {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 10px;
+  background: #000000;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+  transition: background 0.2s;
+}
+
+.attachment-label:hover {
+  background: #222222;
+}
+
+.q-file-input {
+  display: none;
+}
+
+/* RESPONSE INPUT */
+.q-col-response .q-input {
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid #d0d5dd;
+  border-radius: 4px;
   font-size: 13px;
-  color: #9ca3af;
-  font-style: italic;
-  margin: 0;
-  padding: 8px 0;
+  color: #333;
+  background: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
 }
 
-// BUTTONS
+.q-col-response .q-input:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+.q-col-response .q-input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.q-col-response .q-input[type="number"]::-webkit-inner-spin-button,
+.q-col-response .q-input[type="number"]::-webkit-outer-spin-button {
+  display: none;
+}
+
+/* BUTTONS */
 .bottom-btn-wrapper {
   display: flex;
   justify-content: center;
@@ -444,32 +434,34 @@ body {
   letter-spacing: 0.3px;
   cursor: pointer;
   transition: background 0.2s, opacity 0.2s, transform 0.1s;
+}
 
-  &:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-    transform: none;
-  }
+.submit-btn-new:disabled,
+.exit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
 
-  &:not(:disabled):active {
-    transform: translateY(1px);
-  }
+.submit-btn-new:not(:disabled):active,
+.exit-btn:not(:disabled):active {
+  transform: translateY(1px);
 }
 
 .submit-btn-new {
   background-color: #107c10;
   color: #ffffff;
+}
 
-  &:not(:disabled):hover {
-    background-color: #0a6a0a;
-  }
+.submit-btn-new:not(:disabled):hover {
+  background-color: #0a6a0a;
 }
 
 .exit-btn {
   background-color: #d32f2f;
   color: #ffffff;
+}
 
-  &:not(:disabled):hover {
-    background-color: #b71c1c;
-  }
+.exit-btn:not(:disabled):hover {
+  background-color: #b71c1c;
 }

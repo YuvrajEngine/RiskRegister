@@ -23,6 +23,7 @@
     "react": "17.0.1",
     "react-dom": "17.0.1",
     "react-router-dom": "^5.3.4",
+    "sweetalert2": "^11.26.25",
     "tslib": "2.3.1"
   },
   "devDependencies": {

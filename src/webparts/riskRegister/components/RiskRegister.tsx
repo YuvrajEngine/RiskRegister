@@ -8,11 +8,7 @@ export default class RiskRegister extends React.Component<IRiskRegisterProps> {
     return (
       <HashRouter>
         <Switch>
-          <Route
-            exact
-            path="/RiskRegisterLanding"
-            render={() => <RiskRegisterLanding {...this.props} />}
-          />
+          <Route exact path="/RiskRegisterLanding" render={() => <RiskRegisterLanding {...this.props} />}/>
           <Redirect from="/" to="/RiskRegisterLanding" />
         </Switch>
       </HashRouter>
