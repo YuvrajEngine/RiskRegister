@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "risk-register-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/riskRegister/RiskRegisterWebPart.js",
+          "manifest": "./src/webparts/riskRegister/RiskRegisterWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "RiskRegisterWebPartStrings": "lib/webparts/riskRegister/loc/{locale}.js"
+  }
+}

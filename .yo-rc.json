@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.1",
+    "sdksVersions": {},
+    "version": "1.23.0",
+    "libraryName": "risk-register",
+    "libraryId": "607e7bb8-bb6e-4d95-bfbc-3637d306e804",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "RiskRegister",
+    "solutionShortDescription": "RiskRegister description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

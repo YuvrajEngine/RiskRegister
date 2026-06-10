@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "risk-register-client-side-solution",
+    "id": "607e7bb8-bb6e-4d95-bfbc-3637d306e804",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "RiskRegister description"
+      },
+      "longDescription": {
+        "default": "RiskRegister description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "risk-register Feature",
+        "description": "The feature that activates elements of the risk-register solution.",
+        "id": "1b8f1af6-5b38-471a-aa21-5fca21d03c69",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/risk-register.sppkg"
+  }
+}
