@@ -126,9 +126,9 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
 
         {/* BODY */}
         <div className="rr-body">
-          <div className="page-header">
+          {/* <div className="page-header">
             <h2 className="page-title">Supplier Risk Register</h2>
-          </div>
+          </div> */}
 
           {/* VENDOR INFO */}
           <div className="form-container">
@@ -156,7 +156,6 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
                   <input
                     type="text"
                     value={vendorData?.VendorCode || ""}
-                    placeholder="Auto-filled"
                     disabled
                   />
                 </div>
@@ -168,7 +167,6 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
                   <input
                     type="text"
                     value={vendorData?.ContactPerson || ""}
-                    placeholder="Auto-filled"
                     disabled
                   />
                 </div>
@@ -177,7 +175,6 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
                   <input
                     type="email"
                     value={vendorData?.VendorEmailID || ""}
-                    placeholder="Auto-filled"
                     disabled
                   />
                 </div>
@@ -238,7 +235,7 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
               <div className="questionnaire-table">
                 <div className="q-table-header">
                   <span className="q-col-sn">S.N</span>
-                  <span className="q-col-question">Question</span>
+                  <span className="q-col-que">Question</span>
                   <span className="q-col-type">Response Type</span>
                   <span className="q-col-evidence">Evidence Required</span>
                   <span className="q-col-response">Response</span>
@@ -291,15 +288,6 @@ const RiskRegisterLanding: React.FC<IRiskRegisterProps> = (props) => {
               </div>
             </div>
           ))}
-
-          {/* SUBMIT / EXIT — shown only after questionnaire loads */}
-          {/* {showQuestionnaire && (
-            <div className="bottom-btn-wrapper">
-              <button className="submit-btn-new">Submit</button>
-              <button className="exit-btn">Exit</button>
-            </div>
-          )} */}
-
         </div>
       </div>
     </section>
